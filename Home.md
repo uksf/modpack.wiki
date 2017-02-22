@@ -1,5 +1,5 @@
 <p align="center">
-    <img src="https://github.com/uksf/UKSF-SR5-7-11/blob/master/Assets/uksfSource.png" width="256">
+    <img src="https://github.com/uksf/UKSF-SR5-7-11/blob/master/assets/logos/uksfSource.png" width="256">
 </p>
 <p align="center">
     <a href="https://github.com/uksf/UKSF-SR5-7-11/issues">
