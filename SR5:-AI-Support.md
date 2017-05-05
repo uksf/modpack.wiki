@@ -1,5 +1,4 @@
 ## Setup
-
 **Default Method**
 
 This script works on 'areas.' In EDEN place down a series of area markers and change the **variable name** to area1, area2, area3 etc. Once you're happy with the areas you have covered, go into the mission folder (where the mission.sqm and description.ext are) and there is a `spawning.hpp` file. Open that up in your chosen text editor. At the bottom you'll notice a line commented out (has // at the start) that looks similar to `["area1", 3, 10, "CUP_O_RU"] call uksf_spawn_fnc_initPatrol`. The same file does tell you what each part of the array does but it's listed here also with an example:
@@ -22,7 +21,6 @@ To set this up, simply copy the line in the `spawning.hpp` and paste it into a t
 Now, there are two places the AI can spawn. You can place an area marker as you usually would and make the trigger bigger than the area. This method is more realistic as the AI spawn just before you enter an area. This eliminates AI spawning on top of you (see first point on additional section) or behind you AND means you can spot them in advance and have to make tactical decisions - hashtag immersion. The other way is to name the trigger "area1" and have them spawn in the trigger area.
 
 ## How it works:
-
 The idea behind this is to populate an area with random patrols who can support each other. So firstly, using this example:
 
 `["area1", 3, 12, "CUP_O_RU"]`
@@ -36,13 +34,11 @@ If the enemy (i.e. you) are there they will engage. If the enemy have moved away
 At some point an enemy group will be wiped out. When they are, the script will spawn another random group within area1 and they will also begin patrolling. However, if there is an AI group within 500m being contacted, they'll move to support as they normally would do. This last process will repeat until until the group pool has spawned all 12 groups at which point, no more will spawn.
 
 ## Default Values:
-
 - Spawn radius: 500m from players
 - Support radius: 500m
 - Patrol State: SAFE
 
 ## Additional:
-
 ***Note:** This is still in its infancy (as of 05/05/17) so to get best use requires some considerations.*
 
 - BE AWARE: AI will spawn 500m away from players. This means if you're pool is 100 groups with 2 groups spawned at once in an area thats 200m x 200m, once you kill those two groups and sit in the area, new groups will NOT spawn. You will need to move away at least 500m.
@@ -57,5 +53,4 @@ At some point an enemy group will be wiped out. When they are, the script will s
 - You can use this for any faction listed in `spawning.hpp`.
 
 ## Future plans:
-
 - [Feature Requests](https://github.com/uksf/Modpack/issues/98) - This lists what we currently have planned (or at least would like to see).
