@@ -46,7 +46,7 @@ At some point an enemy group will be wiped out. When they are, the script will s
 
 ## Additional:
 
-*Note: This is still in its infancy (as of 05/05/17) so to get best use requires some considerations.
+*Note: This is still in its infancy (as of 05/05/17) so to get best use requires some considerations.*
 
 - BE AWARE: AI will spawn 500m away from players. This means if you're pool is 100 groups with 2 groups spawned at once in an area thats 200m x 200m, once you kill those two groups and sit in the area, new groups will NOT spawn. You will need to move away at least 500m.
 - In CQC environments such as jungles or urban environments, lower the spawn radius value. Setting can be found here: [SETTING NEEDED].
