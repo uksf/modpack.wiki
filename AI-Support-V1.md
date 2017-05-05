@@ -4,12 +4,12 @@
 
 **Default way**
 
-This script works on 'areas.' In EDEN place down a series of area markers and change the **variable name** them area1, area2, area3 etc. Once you're happy with the areas you have covered, go into the mission folder (where the mission.sqm and description.ext are) and there is spawning.hpp file. Open that up in your chosen text editor. At the bottom you'll notice a line commented out (has // at the start) that looks similar to ["area1", 3, 3, "CUP_O_RU"] call fnc_UKSF_Spawn. The same file does tell you what each part of the array does but it's listed here also with an example:
+This script works on 'areas.' In EDEN place down a series of area markers and change the **variable name** to area1, area2, area3 etc. Once you're happy with the areas you have covered, go into the mission folder (where the mission.sqm and description.ext are) and there is a spawning.hpp file. Open that up in your chosen text editor. At the bottom you'll notice a line commented out (has // at the start) that looks similar to ["area1", 3, 3, "CUP_O_RU"] call fnc_UKSF_Spawn. The same file does tell you what each part of the array does but it's listed here also with an example:
 
 ["area1", 3, 12, "CUP_O_RU"];
 
 - First part is the variable name you called your marker.
-- Next is the number of groups you want in the area at anyone time.
+- Next is the number of groups you want in the area at any one time.
 - Thirdly is the 'pool' number i.e. the total number of groups that can spawn over the course of the entire mission.
 - Lastly is the faction you want to spawn groups for.
 
@@ -17,7 +17,7 @@ Once you've made your changes to the scripting.hpp file, save the file and save 
 
 **Triggers**
 
-Use this when you want to cover large areas but dont want the lag lots of AI puts on the server.
+Use this when you want to cover multiple or large areas but dont want the lag lots of AI puts on the server.
 
 To set this up, simply copy the line in the spawning.hpp and paste it into a trigger. Set the trigger up so it's fired by Any Player entering it, tick the server only box, leave repeatable UNTICKED.
 
@@ -48,15 +48,15 @@ At some point an enemy group will be wiped out. When they are, the script will s
 
 *Note: This is still in its infancy (as of 05/05/17) so to get best use requires some considerations.
 
-- BE AWARE: AI will spawn 500m away from players. This means if you're pool is 100 groups with 2 groups spawned at once in a box thats 200m x 200m, once you kill those two groups and sit in the box, new groups will NOT spawn.
+- BE AWARE: AI will spawn 500m away from players. This means if you're pool is 100 groups with 2 groups spawned at once in an area thats 200m x 200m, once you kill those two groups and sit in the area, new groups will NOT spawn. You will need to move away at least 500m.
 - In CQC environments such as jungles or urban environments, lower the spawn radius value. Setting can be found here: [SETTING NEEDED].
 - AI Groups will also include AA groups. This means the AA threat will constantly be updating and not trackable so areas that were safe for aircraft, might become unsafe.
-- Use the triggers setup for multiple objectives.
+- Use the triggers setup for multiple objectives OR large areas.
 - Currently there is no despawn option and deleting enemy in Zeus will just spawn more from the pool. So if you're using multiple areas, be careful not leave lots of AI around.
-- Pre-placed stuff around your objs and relying on the script for patrols is a good mix but limit the amount you pre-place if you plan to have lots of AI groups on the map at once.
-- We've run missions where the pool has been 100 so dont worry about that number being too high.
+- Pre-placed stuff around your objs and relying on the script for patrols is a good mix but limit the amount you pre-placed units if you plan to have lots of AI groups on the map at once.
+- We've run missions where the pool has been 100 so don't worry about that number being too high.
 - For us the AI group upper limit is around 25. Anymore than 25 groups spawned at once and you'll start to see performance issues.
 
 ## Future plans:
 
-- [Features Requests](https://github.com/uksf/Modpack/issues/98) - This lists what we currently have planned (or at least would like to see).
+- [Feature Requests](https://github.com/uksf/Modpack/issues/98) - This lists what we currently have planned (or at least would like to see).
