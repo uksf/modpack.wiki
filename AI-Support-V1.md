@@ -52,6 +52,7 @@ At some point an enemy group will be wiped out. When they are, the script will s
 - In CQC environments such as jungles or urban environments, lower the spawn radius value. Setting can be found here: [SETTING NEEDED].
 - AI Groups will also include AA groups. This means the AA threat will constantly be updating and not trackable so areas that were safe for aircraft, might become unsafe.
 - Use the triggers setup for multiple objectives OR large areas.
+- If you're using triggers, set the markers to be invisible. The markers you place DO NOT disappear until they're initialised. This means until you reach the trigger, there will be a an area marker on the map outlining exactly where the AI are.
 - Currently there is no despawn option and deleting enemy in Zeus will just spawn more from the pool. So if you're using multiple areas, be careful not leave lots of AI around.
 - Pre-placed stuff around your objs and relying on the script for patrols is a good mix but limit the amount you pre-placed units if you plan to have lots of AI groups on the map at once.
 - We've run missions where the pool has been 100 so don't worry about that number being too high.
