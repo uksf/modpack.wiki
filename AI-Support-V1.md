@@ -57,6 +57,7 @@ At some point an enemy group will be wiped out. When they are, the script will s
 - Pre-placed stuff around your objs and relying on the script for patrols is a good mix but limit the amount you pre-placed units if you plan to have lots of AI groups on the map at once.
 - We've run missions where the pool has been 100 so don't worry about that number being too high.
 - For us the AI group upper limit is around 25. Anymore than 25 groups spawned at once and you'll start to see performance issues.
+- You can use this for any faction.
 
 ## Future plans:
 
