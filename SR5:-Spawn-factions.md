@@ -1,5 +1,3 @@
-## Spawning Factions
-
 When using the spawn functions or spawn 3DEN module, a correct faction class name is required. Below is a list of the valid class names:
 
 | Faction        | Class Name |
