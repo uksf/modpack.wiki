@@ -26,3 +26,5 @@ Each hit must pass the following checks:
 - To emulate inaccuracy of reports, the task position is randomised.
 - The task search radius is based on the estimation of distance.
 - If the message is sent by another unit, inaccuracy of report is emulated by increased randomness of search position.
+
+Once a supporting group has completed their seek and destroy waypoint, they will return to their start position and patrol, if they were spawned using the AI Spawning.
