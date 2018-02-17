@@ -17,7 +17,7 @@ The Alive mission template will already be set up in an example format so you ca
 
 - AA Defence network - Consisting of SAM sites and forward radar sites that consist of RADARs (spinny cup ones) and some sort of AA vehicle that actually does the Radar bit. Ensure RADAR is set to active and all the data links and sensor boxes are ticked. SAM sites should be sited rearward. Can still use AA vehicles in their standalone role of needed.
 
-- FOB / PB network - 1 FOB should support 2 or 3 PBs.
+- FOB / PB network - 1 FOB should support 2 or 3 PBs. FOB's can be more heavily manned with PB's providing most of the ambient patrolling. Best practice here is to place a custom obj with say 2 patrols with 100% readiness. Place PB and FOB units manually as ALIVE is notorious for leaving places undefended.
 
 - Logistics network - We won't use AI Commander persistence as its too inflexible for what we need, to that end the SR5 will handle logistics. Have a couple of serious / major logistics bases (serious numbers of ammo, vehicles and assets) or more medium ones with forward deployed logistic bases (ammo dumps and such like). If needs be have several logistical convoys running between these areas with waypoints set to timers at each end (manual - alive wont do this for us).
 
