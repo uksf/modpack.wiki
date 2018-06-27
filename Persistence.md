@@ -64,5 +64,7 @@ To enable persistence, a unique key needs to be added to the `description.ext` f
 
 To override the saved date and time with the date and time setting in the mission file, set `uksf_persistence_overrideSavedDateTime` in `cba_settings.sqf` to `true`
 
+Vehicles can explicitly be marked as persistent using the Eden attribute on the vehicle named `Persistent` in the UKSF category.
+
 ## Future Plans
 - See https://github.com/uksf/modpack/issues/401
