@@ -47,8 +47,7 @@
 
 ### ROMEO 5
 Contents inside medical box, loaded into crate
-- 50 x bandage packing
-- 50 x bandage elastic
+- 150 x bandage elastic
 - 30 x morphine auto injectors
 - 30 x epinephrine auto injectors
 - 30 x 1000 ml blood bags
