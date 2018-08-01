@@ -14,6 +14,28 @@ Tactics
 
 
 Use of Weapon Systems
-- Artillery
--- 
+
+Artillery
+- Area denial
+- Suppression
+- Searching fire
+- FSP
+- Screen
+
+HMGs etc
+- Suppression
 - 
+
+Armour
+- Assault
+- Break in force
+
+Infantry
+
+
+Helicopter
+
+
+Plane
+
+ 
