@@ -4,7 +4,9 @@ Potential Taskings
 - Ambush (Anti Vehicle, Anti Personnel)
 - Strike ops
 - Defence
+- Attack
 - Area denial
+- Disruption
 
 
 Tactics
