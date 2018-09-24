@@ -62,6 +62,3 @@ Contents inside medical box, loaded into crate
 
 ### ROMEO XRAY
 Specify contents of resupply AFTER receiving callsign has advised ready
-- _Hawk, this is Fortune 1, request resupply type romeo xray, advise when ready for  details over._
-- _Fortune 1, Hawk, resupply type romeo xray, ready for details, over._
-- _20 by 200 round 556 box magazines, 10 by Javelin tubes, etc..._
