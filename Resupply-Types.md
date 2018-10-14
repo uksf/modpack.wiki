@@ -44,6 +44,8 @@
 - 60 x 60mm HE rounds
 - 40 x 60mm FLARE rounds
 - 20 x 60mm SMOKE rounds
+- 30 x 60mm AB rounds
+- 2 x 60mm Mortar Tube
 
 ### ROMEO 5
 Contents inside medical box, loaded into crate
@@ -52,6 +54,14 @@ Contents inside medical box, loaded into crate
 - 30 x epinephrine auto injectors
 - 30 x 1000 ml blood bags
 - 20 x 500 ml blood bags
+
+### ROMEO 6
+- 50 x 81mm HE rounds
+- 15 x 81mm FLARE rounds
+- 15 x 81mm SMOKE rounds
+- 30 x 81mm AB rounds
+- 2 x 81mm Mortar Tube
+- 2 x 81mm Mortar Tripod
 
 ### ROMEO FOXTROT 
 - Vehicle Refuel barrel
