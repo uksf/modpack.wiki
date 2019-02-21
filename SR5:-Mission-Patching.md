@@ -1,11 +1,8 @@
-Upon launching a server, a program will open the mission file and remove any playable slots from the mission.
-It will then generate an up-to-date lobby and write this to the mission file. The server will then launch.
-
-Missions are backed up to `_BACKUPS` in the server missions folder.
+Upon uploading a mission or launching a server, the mission file will be patched and validated.
+Playable slots are replaced, unless ignored.
 
 ### Ignoring missions
-- The slots in a mission that is ignored are not patched.
-- Missions without a description.ext are ignored.
+- The slots in an ignored mission are not patched.
 - Missions can be ignored by adding the following flag to the description.ext.
 - `missionPatchingIgnore = 1;`
 - The value does not determine whether a mission is ignored (e.g, 0 does not change whether mission is ignored). The value is simply for a correct compile
