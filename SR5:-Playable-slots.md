@@ -7,7 +7,7 @@ Missions are backed up to `_BACKUPS` in the server missions folder.
 - The slots in a mission that is ignored are not patched.
 - Missions without a description.ext are ignored.
 - Missions can be ignored by adding the following flag to the description.ext.
-- `lobbyPatchingIgnore = 1;`
+- `missionPatchingIgnore = 1;`
 - The value does not determine whether a mission is ignored (e.g, 0 does not change whether mission is ignored). The value is simply for a correct compile
 
 ### Ignoring placed slots
@@ -17,3 +17,9 @@ Missions are backed up to `_BACKUPS` in the server missions folder.
 - This works in tandem with the [CBA Named Groups in Lobby](https://github.com/CBATeam/CBA_A3/wiki/Name-Groups-in-Lobby)
 - If a slot's role description is not empty (`SqnLdr.Beswick.T@JSFAW`), add `@ignore` to ignore the slot. `SqnLdr.Beswick.T@JSFAW@ignore`
 - If a slot's role description is empty, enter `@@ignore` to ignore the slot. This ensures the group is not renamed. `@@ignore`
+
+### Ignoring custom loading image
+- The loading image `uksf.paa` is by default replaced with the latest during mission patching
+- To disable this behaviour for a mission, add the following flag to the description.ext.
+- `missionImageIgnore = 1;`
+- The value does not determine whether image is ignored (e.g, 0 does not change whether image is ignored). The value is simply for a correct compile
