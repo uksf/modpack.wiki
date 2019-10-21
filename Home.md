@@ -6,10 +6,10 @@
         <img src="https://img.shields.io/github/issues/uksf/modpack.svg?style=flat-square&label=Issues" alt="Issues">
     </a>
     <a href="https://github.com/uksf/modpack/blob/master/LICENSE">
-        <img src="https://img.shields.io/badge/license-GPLv3-blue.svg?style=flat-square" alt="License">
+        <img src="https://img.shields.io/badge/license-GPLv3-blue.svg?style=flat-square&label=License" alt="License">
     </a>
-    <a href="https://travis-ci.org/uksf/Modpack">
-        <img src="https://img.shields.io/travis/uksf/Modpack.svg?style=flat-square&label=Build" alt="Build Status">
+    <a href="https://github.com/uksf/modpack/workflows/Arma">
+        <img src="https://img.shields.io/endpoint.svg?url=https%3A%2F%2Factions-badge.atrox.dev%2Fuksf%2Fmodpack%2Fbadge&style=flat-square&label=Build" alt="Build Status" />
     </a>
 </p>
 
