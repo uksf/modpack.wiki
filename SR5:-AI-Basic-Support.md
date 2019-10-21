@@ -22,10 +22,10 @@ Once a supporting group has completed their seek and destroy waypoint, they will
 
 ## Settings
 #### Support - `uksf_mission_support`
-`true`/`false` - `true` to enable support
+`true`/`false` - `default: true` - Determines if basic AI support functionality is used
 
 #### Support Chance - `uksf_mission_supportChance`
-`0 - 50` - `default: 25` - percentage chance to call in support when hit
+`0 - 50` - `default: 25` - Chance for support to be called in by AI
 
 #### Support Distance - `uksf_mission_supportDistance`
-`250 - 1500` - `default: 500` - radius range of the support radio
+`250 - 1500` - `default: 500` - Defines distance in metres that AI groups will support each other. Emulates short-range radio communications. Larger values could adversely affect performance.
