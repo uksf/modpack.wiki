@@ -26,7 +26,7 @@ The Persistence module allows important player details to be saved and loaded ac
 - Damage
 - ACE medical states
 - ACE Attached items (chemlight/strobes etc)
-- ACRE radio channels (NOT any set details such as PTT key, ear setting etc)
+- ACRE radio channels
 - If in a vehicle, the vehicle's unique ID and the player's role in vehicle
 
 #### The following data is saved and loaded for vehicles:
@@ -41,7 +41,7 @@ The Persistence module allows important player details to be saved and loaded ac
 - Pylon configuration
 - Ammo, fuel, and repair cargo (logistics vehicles)
 - ACE attached objects (chemlights/strobes etc)
-- ACRE rack channels (NOT any set details per player such as PTT key, ear setting etc)
+- ACRE rack channels (NOT any details per player such as PTT key, ear setting etc)
 - ACE cargo (each cargo object is also checked for cargo & inventory, so boxes in boxes in boxes etc is allowed)
 - Inventory
 
@@ -53,8 +53,8 @@ The Persistence module allows important player details to be saved and loaded ac
 ### Notes
 - When a vehicle is placed in mission then later saved and loaded in the following mission, the original mission vehicle is deleted.
 - The above does not apply when a loaded vehicle is then destroyed, where the following mission the original vehicle is present again.
-- Some ACE medical information may be mission upon load, or incorrectly set. Please report any major issues.
-- Whitelisted admins have an ACE self-interaction option that will trigger a server shutdown. This will reliably save all data for all players on the server, as well as valid vehicles. **Closing the server via `#shutdown` or on the dedi box WILL NOT save data**
+- Some ACE medical information may be missing upon load, or incorrectly set. Please report any major issues.
+- Whitelisted admins have an ACE self-interaction option that will trigger a server shutdown. This will reliably save all data for all players on the server, as well as valid vehicles. **Closing the server via `#shutdown` WILL NOT save data**
 
 ## SR5
 To enable persistence, a unique key needs to be added to the `description.ext` file.
