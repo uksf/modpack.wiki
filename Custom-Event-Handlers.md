@@ -11,6 +11,7 @@ Events are sorted by module with their fully qualified name.
 ## Events that should be handled
 
 An event that should be handled is one which your code can hook into to provide a certain behaviour on top of the default behaviour.
+
 **Note:** default behaviour cannot be overwritten.
 
 For example, you would handle an event by adding an event handler:
@@ -75,6 +76,7 @@ This would display a hint when an AI is shot, on the same client as where the AI
 ## Events that should be raised
 
 An event that should be raised is one which your code should execute, in order to have some default behaviour run.
+
 **Note:** default raises cannot be overwritten.
 
 An event designed to be raised can still be handled if your use case requires it.
