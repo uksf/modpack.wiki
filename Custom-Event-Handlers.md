@@ -53,8 +53,6 @@ This would display a hint when an AI is shot, on the same client as where the AI
 - Handled by the base AI support to send a group back on patrol
 - Parameters: [`_group` \<OBJECT\>, `_patrolPosition` \<ARRAY\>]
 
----
-
 ### Persistence (Handle)
 
 #### uksf_persistence_firstKilled
@@ -104,8 +102,6 @@ This would add the player object to all curators.
 - In the case of the `Add full ACE Arsenal` module, this event is raised before the `uksf_arsenal_addArsenalAction` event
 - Parameters: [`_object` \<OBJECT\>]
 
----
-
 ### Caching
 
 #### uksf_caching_disableCache
@@ -140,8 +136,6 @@ This would add the player object to all curators.
 - Can only be raised onto the `server`
 - Parameters: [`_group` \<GROUP\>, `_state` \<BOOLEAN\>]
 
----
-
 ### Cleanup
 
 #### uksf_cleanup_addKilled
@@ -150,8 +144,6 @@ This would add the player object to all curators.
 - Raised when any object is killed when not excluded from cleanup, and when an object is added to cleanup by the zeus module `Cleanup exclude` and was previously excluded from cleanup
 - Can only be raised onto the `server`
 - Parameters: [`_object` \<OBJECT\>]
-
----
 
 ### Common
 
@@ -202,8 +194,6 @@ This would add the player object to all curators.
 - Can only be raised onto the `server`
 - Parameters: [`_delay` \<SCALAR\>, `_object` \<OBJECT\>]
 
----
-
 ### Curator
 
 #### uksf_curator_setCuratorsLocked
@@ -212,8 +202,6 @@ This would add the player object to all curators.
 - Raised from the `Lock Curators` and `Unlock Curators` interactions
 - Can only be raised onto the `server`
 - Parameters: [`_locked` \<BOOLEAN\>]
-
----
 
 ### Mission (Raise)
 
@@ -232,8 +220,6 @@ This would add the player object to all curators.
 - Parameters: [`_caller` \<OBJECT\>, `_artillery` \<OBJECT\>, `_targetPosition` \<ARRAY\>, `_callerDistance` \<SCALAR\>, `_stage` \<OBJECT\> (Optional, Default: 0), `_previousPosition` \<ARRAY\> (Optional)]
 - The `_stage` parameter determines the type of fire mission. Stage 0 Check round (far), Stage 1 Check round (near), Stage 2 Barrage (close)
 - A stage will always call the next stage in the sequence, apart from stage 2
-
----
 
 ### Persistence (Raise)
 
@@ -258,8 +244,6 @@ This would add the player object to all curators.
 - Can only be raised onto the `server`
 - Parameters: none
 
----
-
 ### Special
 
 #### uksf_special_movingTarget
@@ -267,8 +251,6 @@ This would add the player object to all curators.
 - Makes an object a moving target
 - Can only be raised where `_target` is `local`
 - Parameters: [`_target` \<OBJECT\>, `_direction` \<SCALAR\>, `_distance` \<SCALAR\>, `_speed` \<SCALAR\>, `_timeout` \<SCALAR\> (Optional, Default: 10), `_pause` \<SCALAR\> (Optional, Default: 2)]
-
----
 
 ### Zeus
 
