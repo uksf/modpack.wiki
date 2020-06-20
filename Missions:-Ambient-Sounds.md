@@ -2,9 +2,11 @@
 
 ```
 sndAmbBattle = [
-{playSound3D ["A3\Sounds_F\environment\ambient\battlefield\battlefield_firefight2.wss", atv1, false, atv1, 50, 1, 1000];
-playSound3D ["A3\Sounds_F\environment\ambient\battlefield\battlefield_firefight3.wss", atv1, false, atv1, 50, 1, 1000];
-playSound3D ["A3\Sounds_F\environment\ambient\battlefield\battlefield_explosions2.wss", atv1, false, atv1, 50, 1, 1000];}, 10] call CBA_fnc_addPerFrameHandler;
+{
+	playSound3D ["A3\Sounds_F\environment\ambient\battlefield\battlefield_firefight2.wss", atv1, false, atv1, 50, 1, 1000];
+	playSound3D ["A3\Sounds_F\environment\ambient\battlefield\battlefield_firefight3.wss", atv1, false, atv1, 50, 1, 1000];
+	playSound3D ["A3\Sounds_F\environment\ambient\battlefield\battlefield_explosions2.wss", atv1, false, atv1, 50, 1, 1000];
+}, 10] call CBA_fnc_addPerFrameHandler;
 ```
 
 This plays 3 sounds (firefight1, 2 + explosions2) every ten seconds. 
