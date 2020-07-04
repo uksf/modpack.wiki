@@ -16,6 +16,8 @@ These zones can be used as follows:
 - Both include and exclude zones - dynamic patrols will only spawn when players are inside the include zones (exclude zones are ignored)
 - Exclude zones inside include zones - dynamic patrols will only spawn when players are inside the include zones, but not when players are also inside the exclude zones
 
+The setting `force uksf_mission_dynamicPatrolEnabled = true;` in `cba_settings.sqf` is required for either mode to run.
+
 ## Basic Mode
 
 Basic dynamic patrols will use the settings defined in CBA settings to spawn patrols near to players, anywhere on the map.
