@@ -217,8 +217,16 @@ This would add the player object to all curators.
 - Runs a fire mission for a given artillery object
 - Raised by the `uksf_mission_fnc_artillerySupport` function
 - Can only be raised where `_artillery` is `local`
-- Parameters: [`_caller` \<OBJECT\>, `_artillery` \<OBJECT\>, `_targetPosition` \<ARRAY\>, `_callerDistance` \<SCALAR\>, `_stage` \<OBJECT\> (Optional, Default: 0), `_previousPosition` \<ARRAY\> (Optional)]
-- The `_stage` parameter determines the type of fire mission. Stage 0 Check round (far), Stage 1 Check round (near), Stage 2 Barrage (close)
+- Parameters: [
+    `_caller` \<OBJECT\>,
+    `_artillery` \<OBJECT\>,
+    `_targetPosition` \<ARRAY\>,
+    `_stage` \<OBJECT\> (Optional, Don't specify unless skipping a stage, Default: 0),
+    `_previousPosition` \<ARRAY\> (Optional, Required if stage is not 0),
+    `_spread` \<SCALAR\> (Optional, Required if stage is not 0, Overwritten if stage 0 runs first)
+  ]
+- The `_stage` parameter determines the type of fire mission. Stage 0 Check
+  round (far), Stage 1 Check round (near), Stage 2 Barrage (close)
 - A stage will always call the next stage in the sequence, apart from stage 2
 
 ### Persistence (Raise)
