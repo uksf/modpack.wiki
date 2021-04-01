@@ -164,7 +164,7 @@ Empty crate
 | ----- | ----- |
 | 81mm Mortar | 1 |
 | Tripod | 1 |
-| Illumination Roiunds | 20 |
+| Illumination Rounds | 20 |
 
 <br/>
 </details>
