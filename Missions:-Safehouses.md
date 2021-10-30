@@ -13,7 +13,7 @@ There are 2 modules in Eden to control safehouse creation.
 - All objects in the prefab area have their data saved to use for creation at safehouse locations.
 - A few things to note regarding these objects:
   - The anchor object is not allowed to have simulation or damage disabled. This is necessary for destruction detection.
-  - Objects are created from low height to high height, to try and avoid objects on tables for examples from being placed incorrectly.
+  - Objects are created from low height to high height, to try and avoid objects on tables for example being placed incorrectly.
   - When creating a prefab, be cautious about placing lots of objects in very close proximity. There is no collision check on creation, and minute differences in terrain heights at a safehouse location can cause objects to clip a tiny amount, causing them to break or fly away. The system will try to detect if an object has been placed with nothing under it, and attempt to place it on top of whatever is next under it. For example, an item on a table could be placed on the table or on the ground beneath it.
   - Building states are not currently saved, so partially destroyed buildings or door settings will not be transferred when creating a prefab at a safehouse location. This is planned for the future.
   - Object inventory and ACE medical/repair settings are saved.
