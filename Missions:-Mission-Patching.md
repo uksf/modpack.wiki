@@ -20,3 +20,7 @@ Playable slots are replaced, unless ignored.
 - To disable this behaviour for a mission, add the following flag to the description.ext.
 - `missionImageIgnore = 1;`
 - The value does not determine whether image is ignored (e.g, 0 does not change whether image is ignored). The value is simply for a correct compile
+
+### Simple mission packing
+- `missionUseSimplePack = 1;`
+- Details TBC
