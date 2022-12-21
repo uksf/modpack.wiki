@@ -1,16 +1,15 @@
-The default loadouts accessible through the load menu in Arsenal can be configured per mission in `CfgLoadouts.hpp`.
+The default loadouts available in the ACE Arsenal can be extended per mission
 
 ## Exporting Loadouts
-- If the mission is for a main op, the loadouts must be compatible with the gear used on Saturdays.
-- To get the arsenal with gear on Saturdays, download the mission template and run in multiplayer.
-- Create the loadout in Arsenal and load it onto yourself.
-- Run `copyToClipboard str (getUnitLoadout player)` in the debug console.
-- **IMPORTANT** Paste the output array into notepad, and replace all instances of `"` with `'`.
-- In the `CfgLoadouts.hpp` file of your mission, delete the comment lines to enable the loadouts.
-- Add a loadout with a unique class name, e.g `uksf_arsenal_loadout_1paraBreacher`, a relevant name, and the formatted loadout pasted from notepad.
-- These will then be accessible in the load menu in arsenal. If the same class name as an existing loadout is in CfgLoadouts, the mission version will be used.
+- If the mission is for a main op, the loadouts must be compatible with the gear used on Saturdays
+- Create a loadout in ACE Arsenal and load it onto yourself
+- Open the debug console and execute `copyToClipboard str (getUnitLoadout player)`
+- **IMPORTANT** Paste the output array into notepad, and replace all instances of `"` with `'`
+- In the `description.ext` file of your mission, add a class section at the bottom named `uksf_arsenal_loadouts` (See example)
+- Add a loadout with a unique class name, e.g `uksf_arsenal_loadout_1paraBreacher`, a relevant name, and the formatted loadout pasted from notepad
+- These will then be available in the ACE Arsenal default loadouts. If the same class name as an existing loadout is configured, the mission version will be used
 
-### Example CfgLoadouts.hpp
+### Example
 ```
 class uksf_arsenal_loadouts {
     //Example - This will overwrite the default modpack loadout (same class name)
