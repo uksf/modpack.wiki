@@ -23,4 +23,5 @@ Playable slots are replaced, unless ignored.
 
 ### Simple mission packing
 - `missionUseSimplePack = 1;`
-- Details TBC
+- Uses a simple PBO packing method (PBO manager)
+- Only use this if missions will absolutely not upload without errors
